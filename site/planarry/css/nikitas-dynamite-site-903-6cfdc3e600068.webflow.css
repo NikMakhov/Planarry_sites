@@ -4240,7 +4240,7 @@ figcaption {
   display: none;
 }
 
-.fprmtocall {
+.start {
   background-color: #f2f2f2;
   border-radius: 12px;
   flex-flow: column;
@@ -4249,25 +4249,26 @@ figcaption {
   width: 400px;
   height: 420px;
   padding: 10px;
-  display: none;
+  display: flex;
 }
 
-.fprmtocall.state1 {
+.start.state1 {
   justify-content: flex-start;
   align-items: center;
   width: 600px;
   height: 300px;
   padding-top: 40px;
-  display: flex;
+  display: block;
   position: absolute;
 }
 
-.fprmtocall.state3 {
+.start.state3 {
   margin-left: auto;
   margin-right: auto;
+  display: none;
 }
 
-.fprmtocall.stat2 {
+.start.stat2 {
   display: flex;
 }
 
@@ -8098,7 +8099,7 @@ figcaption {
     display: none;
   }
 
-  .fprmtocall.state1 {
+  .start.state1 {
     width: 95%;
     height: 46%;
   }
