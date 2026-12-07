@@ -7358,6 +7358,10 @@ figcaption {
   }
 
   .heading-2 {
+    text-align: center;
+    align-self: flex-start;
+    width: 393px;
+    max-width: 450px;
     margin-left: auto;
     margin-right: auto;
     font-size: 30px;
@@ -7365,6 +7369,8 @@ figcaption {
   }
 
   .section-6 {
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
     padding-top: 40px;
     padding-bottom: 60px;
   }
@@ -7935,11 +7941,20 @@ figcaption {
   .div-block-64 {
     grid-column-gap: 0px;
     grid-row-gap: 0px;
-    text-align: center;
+    text-align: left;
+    flex-flow: column;
+    flex: 1;
     justify-content: center;
     align-items: center;
+    width: 393px;
+    max-width: 450px;
     padding-left: 10px;
     padding-right: 10px;
+    display: block;
+  }
+
+  .div-block-64.errv {
+    width: 393px;
   }
 
   .div-block-65.mobil {
@@ -8142,6 +8157,23 @@ figcaption {
     grid-auto-flow: row;
     justify-content: flex-start;
     align-items: flex-start;
+    display: flex;
+  }
+
+  .div-block-71.errv {
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    text-align: left;
+    flex-flow: column;
+    justify-content: center;
+    align-self: center;
+    align-items: center;
+    width: 393px;
+    max-width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 10px;
+    padding-right: 10px;
     display: flex;
   }
 
@@ -8512,6 +8544,21 @@ figcaption {
     grid-row-gap: 22px;
     flex-flow: row;
   }
+
+  .rich-text-block {
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+  }
+
+  .bold-text-32 {
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 26px;
+  }
 }
 
 #w-node-_88a386dd-8f07-0c34-70f0-2d9f87e2971b-87e29718 {
@@ -8735,7 +8782,7 @@ figcaption {
   place-self: center;
 }
 
-#w-node-f0faa1a3-d31b-e4c3-fc02-2775d3ab0517-61b05112, #w-node-be296c6e-0ef7-3ccf-03f2-1fa76e32f3c9-c74f9751, #w-node-d7631164-82ce-e327-f912-569dfcadb09b-2245d592 {
+#w-node-f0faa1a3-d31b-e4c3-fc02-2775d3ab0517-61b05112, #w-node-be296c6e-0ef7-3ccf-03f2-1fa76e32f3c9-c74f9751 {
   grid-area: span 1 / span 1 / span 1 / span 1;
   place-self: auto;
 }
